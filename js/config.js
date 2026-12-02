@@ -7,13 +7,13 @@
    ============================================================ */
 window.SITE_CONFIG = {
   // TODO: 이메일 주소  예) "name@example.com"
-  email: "",
+  email: "linhleo1008@naver.com",
 
   // TODO: 전화번호  예) "010-0000-0000"
-  phone: "",
+  phone: "010-2349-7202",
 
   // TODO: LinkedIn 프로필 전체 주소  예) "https://www.linkedin.com/in/your-id"
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/than-khanh-linh-3a37382bb",
 
   // Instagram 아이디 (@ 없이)
   instagram: "linhleo10_08",
@@ -23,5 +23,5 @@ window.SITE_CONFIG = {
   resumeUrl: "",
 
   // TODO: 졸업년월  예) "2024.02"
-  gradDate: ""
+  gradDate: "2024.08"
 };
