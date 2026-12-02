@@ -169,7 +169,7 @@
           <p class="visually-hidden" aria-live="polite" id="demo-live"></p>
 
           <div class="demo__grid">
-            <!-- 직접 그린 가상의 앱 화면 (실제 회사 화면 아님). 스크린리더에는 오른쪽 이슈 목록으로 내용 전달 -->
+            <!-- 실제 수정 사례 4건의 문구로 다시 그린 예시 화면 (회사 화면 캡처 아님). 스크린리더에는 오른쪽 이슈 목록으로 내용 전달 -->
             <figure class="demo__figure">
               <div class="phone" aria-hidden="true" lang="vi">
                 <div class="phone__notch"></div>
@@ -177,50 +177,32 @@
 
                 <div class="appbar">
                   <span class="appbar__back">‹</span>
-                  <span class="appbar__title">Cài đặt thông báo</span>
-                  <span class="appbar__action pin-wrap">
-                    <span class="when-before">저장</span><span class="when-after">Lưu</span>
-                    <span class="pin pin--3">3</span>
-                  </span>
+                  <span class="appbar__title">Thống kê trận đấu</span>
+                </div>
+
+                <div class="score">
+                  <span class="score__team">Arsenal</span><b class="score__num">2 – 1</b><span class="score__team">Chelsea</span>
                 </div>
 
                 <div class="tabs pin-wrap">
-                  <span class="tab is-active">Tất cả</span>
-                  <span class="tab">Đang diễn ra</span>
-                  <span class="tab">Đã kết thúc</span>
-                  <span class="pin pin--2">2</span>
+                  <span class="tab is-active"><span class="when-before">Trò chơi đầy đủ</span><span class="when-after">Toàn trận</span></span>
+                  <span class="tab">Hiệp 1</span>
+                  <span class="tab">Hiệp 2</span>
+                  <span class="pin pin--1">1</span>
                 </div>
 
-                <ul class="rows">
-                  <li class="row">
-                    <span class="row__icon row__icon--a"></span>
-                    <span class="row__body">
-                      <span class="row__title">Sự kiện cuối tuần</span>
-                      <span class="row__meta pin-wrap"><span class="when-before">2026.11.26</span><span class="when-after">26/11/2026</span><span class="pin pin--4">4</span></span>
-                    </span>
-                    <span class="switch is-on"></span>
-                  </li>
-                  <li class="row">
-                    <span class="row__icon row__icon--b"></span>
-                    <span class="row__body">
-                      <span class="row__title">Nhắc lịch hằng ngày</span>
-                      <span class="row__meta"><span class="when-before">2026.11.27</span><span class="when-after">27/11/2026</span></span>
-                    </span>
-                    <span class="switch"></span>
-                  </li>
-                  <li class="row">
-                    <span class="row__icon row__icon--c"></span>
-                    <span class="row__body">
-                      <span class="row__title">Tin tức mới</span>
-                      <span class="row__meta"><span class="when-before">2026.11.28</span><span class="when-after">28/11/2026</span></span>
-                    </span>
-                    <span class="switch is-on"></span>
-                  </li>
+                <p class="stat-head pin-wrap"><span class="when-before">Khả năng tấn công So sánh</span><span class="when-after">So sánh khả năng tấn công</span><span class="pin pin--2">2</span></p>
+                <ul class="stats">
+                  <li><b>14</b><span>Cú sút</span><b>9</b></li>
+                  <li><b>6</b><span>Sút trúng đích</span><b>3</b></li>
+                  <li><b>5</b><span>Phạt góc</span><b>4</b></li>
+                  <li class="pin-wrap"><b>1</b><span class="stat-hl"><span class="when-before">Cảnh cáo</span><span class="when-after">Thẻ vàng</span></span><b>3</b><span class="pin pin--3">3</span></li>
                 </ul>
 
-                <div class="cta pin-wrap">
-                  <span class="cta__btn">Nhận thông báo đẩy</span>
-                  <span class="pin pin--1">1</span>
+                <div class="event pin-wrap">
+                  <span class="event__min">63'</span><span class="event__ic">⚽</span>
+                  <span class="event__tx"><span class="when-before">Pạt đền</span><span class="when-after">Phạt đền</span> · Arsenal</span>
+                  <span class="pin pin--4">4</span>
                 </div>
                 <div class="phone__home"></div>
               </div>
@@ -233,7 +215,7 @@
                 <li class="issue">
                   <span class="issue__n" aria-hidden="true">1</span>
                   <div class="issue__body">
-                    <p class="issue__head"><span class="mono issue__id">LQA-001</span><span class="tag" data-i18n="demo.type.ui"></span>
+                    <p class="issue__head"><span class="mono issue__id">LQA-001</span><span class="tag" data-i18n="demo.type.context"></span>
                       <span class="badge badge--bug when-before">OPEN</span><span class="badge badge--fixed when-after">FIXED</span></p>
                     <p class="issue__title" data-i18n="demo.i1.title"></p>
                     <p class="issue__desc" data-i18n="demo.i1.desc"></p>
@@ -242,7 +224,7 @@
                 <li class="issue">
                   <span class="issue__n" aria-hidden="true">2</span>
                   <div class="issue__body">
-                    <p class="issue__head"><span class="mono issue__id">LQA-002</span><span class="tag" data-i18n="demo.type.ui"></span>
+                    <p class="issue__head"><span class="mono issue__id">LQA-002</span><span class="tag" data-i18n="demo.type.order"></span>
                       <span class="badge badge--bug when-before">OPEN</span><span class="badge badge--fixed when-after">FIXED</span></p>
                     <p class="issue__title" data-i18n="demo.i2.title"></p>
                     <p class="issue__desc" data-i18n="demo.i2.desc"></p>
@@ -251,7 +233,7 @@
                 <li class="issue">
                   <span class="issue__n" aria-hidden="true">3</span>
                   <div class="issue__body">
-                    <p class="issue__head"><span class="mono issue__id">LQA-003</span><span class="tag" data-i18n="demo.type.string"></span>
+                    <p class="issue__head"><span class="mono issue__id">LQA-003</span><span class="tag" data-i18n="demo.type.term"></span>
                       <span class="badge badge--bug when-before">OPEN</span><span class="badge badge--fixed when-after">FIXED</span></p>
                     <p class="issue__title" data-i18n="demo.i3.title"></p>
                     <p class="issue__desc" data-i18n="demo.i3.desc"></p>
@@ -260,7 +242,7 @@
                 <li class="issue">
                   <span class="issue__n" aria-hidden="true">4</span>
                   <div class="issue__body">
-                    <p class="issue__head"><span class="mono issue__id">LQA-004</span><span class="tag" data-i18n="demo.type.format"></span>
+                    <p class="issue__head"><span class="mono issue__id">LQA-004</span><span class="tag" data-i18n="demo.type.spell"></span>
                       <span class="badge badge--bug when-before">OPEN</span><span class="badge badge--fixed when-after">FIXED</span></p>
                     <p class="issue__title" data-i18n="demo.i4.title"></p>
                     <p class="issue__desc" data-i18n="demo.i4.desc"></p>

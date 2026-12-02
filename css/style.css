@@ -310,24 +310,25 @@ main:focus { outline: none; }
 .switch.is-on { background: #2848c9; }
 .switch.is-on::after { left: 19px; }
 
-.cta { padding: 10px 16px 0; display: flex; justify-content: center; }
-.cta__btn {
-  display: block; background: #2848c9; color: #fff; font-weight: 700; font-size: 15px;
-  border-radius: 12px; padding: 13px 16px; text-align: center;
-}
+/* Màn hình thống kê trận đấu (dựng lại từ các lỗi thật đã sửa) */
+.score { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 12px 16px 10px; font-size: 13px; font-weight: 650; }
+.score__num { font-size: 20px; font-variant-numeric: tabular-nums; }
+.tab { flex: 1 1 0; white-space: nowrap; }
+.stat-head { margin: 12px 16px 4px; font-size: 12.5px; font-weight: 700; color: #475467; }
+.stats { list-style: none; padding: 0 16px; }
+.stats li { display: grid; grid-template-columns: 32px 1fr 32px; align-items: center; padding: 8px 0; border-bottom: 1px solid #f0f2f5; font-size: 13.5px; text-align: center; }
+.stats li b { font-variant-numeric: tabular-nums; }
+.stats li > span:not(.pin) { color: #475467; }
+.event { display: flex; align-items: center; gap: 8px; margin: 12px 16px 0; padding: 10px 12px; border-radius: 12px; background: #f4f6fa; font-size: 13.5px; }
+.event__min { font-weight: 700; color: #2848c9; font-variant-numeric: tabular-nums; }
+.event__tx { font-weight: 600; }
 
-/* BEFORE: 한국어 기준 고정 폭 → 베트남어가 잘리고 넘침 */
-.demo[data-state="before"] .tab { flex: 0 0 52px; white-space: nowrap; overflow: visible; text-align: left; }
-.demo[data-state="before"] .tab:not(.is-active) { color: #5b6474; }
-.demo[data-state="before"] .cta__btn { width: 140px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.demo[data-state="before"] .appbar__action .when-before { font-family: var(--font); }
+/* Trạng thái lỗi: tô đỏ chỗ sai */
+.demo[data-state="before"] .tab.is-active .when-before,
+.demo[data-state="before"] .stat-head .when-before,
+.demo[data-state="before"] .stat-hl .when-before,
+.demo[data-state="before"] .event__tx .when-before { color: var(--bug); text-decoration: underline wavy rgba(180,35,24,.6); text-underline-offset: 3px; }
 
-/* AFTER: 유연한 폭 + 줄바꿈 허용 */
-.demo[data-state="after"] .tab { flex: 1 1 0; white-space: normal; padding-left: 1px; padding-right: 1px; font-size: 12.5px; }
-.demo[data-state="after"] .cta { display: block; }
-.demo[data-state="after"] .cta__btn { width: 100%; }
-
-/* 번호 핀 */
 .pin-wrap { position: relative; }
 .pin {
   position: absolute; z-index: 2; width: 20px; height: 20px; border-radius: 50%;
@@ -336,12 +337,10 @@ main:focus { outline: none; }
 }
 .demo[data-state="before"] .pin { background: var(--bug); }
 .demo[data-state="after"] .pin { background: var(--pass); }
-.pin--1 { top: 0; right: 8px; }
-.pin--2 { top: -8px; right: 6px; }
-.pin--3 { top: -14px; right: -14px; }
-.pin--4 { top: -4px; right: -26px; }
-.demo[data-state="before"] .tabs { outline: 2px dashed rgba(180,35,24,.55); outline-offset: -2px; }
-.demo[data-state="before"] .cta__btn { outline: 2px dashed rgba(180,35,24,.7); outline-offset: 3px; }
+.pin--1 { top: -6px; right: 4px; }
+.pin--2 { top: -8px; right: -6px; }
+.pin--3 { top: 50%; right: -14px; transform: translateY(-50%); }
+.pin--4 { top: -10px; right: -10px; }
 
 /* 이슈 목록 */
 .issues__title { font-size: 17px; font-weight: 750; margin-bottom: 12px; }
