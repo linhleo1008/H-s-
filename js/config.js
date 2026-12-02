@@ -20,7 +20,10 @@ window.SITE_CONFIG = {
 
   // TODO: 이력서 PDF 경로. assets 폴더에 파일을 넣고 경로를 적으세요.
   // 예) "assets/resume-than-khanh-linh.pdf"  또는 Google Drive 공유 링크
-  resumeUrl: "",
+  resumeUrl: "assets/CV_ThanKhanhLinh_ko.pdf",
+  // Bản CV theo ngôn ngữ đang xem (EN / VI). Xuất lại từ trang bằng Ctrl+P → Lưu PDF khi sửa nội dung.
+  resumeUrl_en: "assets/CV_ThanKhanhLinh_en.pdf",
+  resumeUrl_vi: "assets/CV_ThanKhanhLinh_vi.pdf",
 
   // TODO: 졸업년월  예) "2024.02"
   gradDate: "2024.08"

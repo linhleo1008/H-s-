@@ -57,7 +57,8 @@
 
     document.querySelectorAll("[data-config-link]").forEach(function (el) {
       var key = el.getAttribute("data-config-link");
-      var val = clean(CFG[key]);
+      // Có bản theo ngôn ngữ (vd. resumeUrl_en) thì dùng bản đó, không thì dùng bản chung
+      var val = clean(CFG[key + "_" + current]) || clean(CFG[key]);
       if (val) {
         el.setAttribute("href", val);
         el.setAttribute("download", "");
