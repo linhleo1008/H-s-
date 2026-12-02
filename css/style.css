@@ -298,7 +298,8 @@ main:focus { outline: none; }
 .switch.is-on::after { left: 19px; }
 
 /* Màn hình thống kê trận đấu (dựng lại từ các lỗi thật đã sửa) */
-.score { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 12px 16px 10px; font-size: 13px; font-weight: 650; }
+.league { margin: 10px auto 0; width: max-content; font-size: 12px; font-weight: 700; color: #475467; background: #f4f6fa; border-radius: 999px; padding: 3px 10px; }
+.score { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 6px 16px 10px; font-size: 13px; font-weight: 650; }
 .score__num { font-size: 20px; font-variant-numeric: tabular-nums; }
 .tab { flex: 1 1 0; white-space: nowrap; }
 .stat-head { margin: 12px 16px 4px; font-size: 12.5px; font-weight: 700; color: #475467; }
@@ -311,7 +312,7 @@ main:focus { outline: none; }
 .event__tx { font-weight: 600; }
 
 /* Trạng thái lỗi: tô đỏ chỗ sai */
-.demo[data-state="before"] .tab.is-active .when-before,
+.demo[data-state="before"] .league .when-before,
 .demo[data-state="before"] .stat-head .when-before,
 .demo[data-state="before"] .stat-hl .when-before,
 .demo[data-state="before"] .event__tx .when-before { color: var(--bug); text-decoration: underline wavy rgba(180,35,24,.6); text-underline-offset: 3px; }
@@ -324,7 +325,7 @@ main:focus { outline: none; }
 }
 .demo[data-state="before"] .pin { background: var(--bug); }
 .demo[data-state="after"] .pin { background: var(--pass); }
-.pin--1 { top: -6px; right: 4px; }
+.pin--1 { top: -8px; right: -18px; }
 .pin--2 { top: -8px; right: -6px; }
 .pin--3 { top: 50%; right: -14px; transform: translateY(-50%); }
 .pin--4 { top: -10px; right: -10px; }
