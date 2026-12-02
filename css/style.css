@@ -421,6 +421,9 @@ main:focus { outline: none; }
 @media (min-width: 760px) {
   .skills { grid-template-columns: 1fr 1fr; column-gap: 32px; padding: 8px 28px; }
   .skills__group:nth-child(2) { border-top: 0; }
+  /* Nhóm “Kỹ năng chính” trải hết chiều ngang; 2 nhóm ngay sau vẫn có đường kẻ */
+  .skills__group--core { grid-column: 1 / -1; }
+  .skills__group--core + .skills__group, .skills__group--core + .skills__group + .skills__group { border-top: 1px solid var(--line); }
 }
 
 .edu { padding: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
